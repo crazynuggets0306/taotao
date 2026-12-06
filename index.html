@@ -9322,15 +9322,7 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
            几何实测（390×844）：不加收紧时卡高 357→495px 会把 #864 指引条挤出首屏（top 885 > vh 844，S6 与 about-tip
            脚本 B6 双红），同批把顶卡行距 1.8→1.6、段间距/内边距/下边距微收（字号 12.5px、颜色、六段内容一字不动），
            收紧后顶卡 437px、指引条 top 823（vh 844，仍在首屏、余量 21px）；verify-973 S5 上限 420→470，S6 不变仍硬。 -->
-      <div class="splash-bigwarn" data-content-warn="1">
-        <div class="splash-bigwarn-t">使用前必看 · 本站内容非常多，不适用建议不使用本站</div>
-        <p><strong>网站本质只是工具，使用效果取决于个人使用和个人理解</strong>，各种原因都需要适应和调整。</p>
-        <p><strong>网站内置内容非常非常多，需给一定时间适应和根据个人使用习惯调整</strong>，或不适用建议不使用这个网站。</p>
-        <p><strong>回复设置概率，非常多功能的时间和概率，全部都是公开的可以自己调</strong>，功能也可以自己设置关闭。</p>
-        <p><strong>聊天字卡也可以单独关闭某个分组或关闭某个单独的字卡。</strong>默认聊天字卡的词典字卡太多，不适用建议关闭。</p>
-        <p><strong>字卡回复高频和通话高频都可以自行调整。</strong>不要因为我之前一直在帮人修设备bug和强调可以帮人修不同手机型号的设备兼容bug，就把我的功能和设计也当成bug啊。已无力解释，可自行在功能说明里查看。</p>
-        <p><strong>这个字卡网站本质只是工具，好不好用取决于个人。</strong>如果说任何设置都没有自己调整，说不好用，混乱的问题，开屏里已经提示和强调过了需按个人使用自行设置。</p>
-      </div>
+      
       <!-- v8.29 #976（用户 2026-09-21 直派「开屏里的颜色太乱，内容也很乱，怎么优化一下？」＋两条约束：
            「不要删除我的内容」「必读卡挪到品牌卡前」）——
            必读卡整组前移到品牌卡之前：原先 7 张必读卡被切成两半（2 张在品牌卡内、5 张在公告卡内），中间隔着
@@ -9343,82 +9335,7 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
            静态 DOM：不占 data-anti-scam / data-browser-warn / data-stop-update / data-about-tip 命名空间；
            防倒卖回填（clock.js ensureBar / ensureBulletin）与 5s 看门狗（pwa.js）的插入锚点同批改到本容器
            （查找仍按整个开屏范围，老副本没有本容器时回退 #splash-notice，二传副本照常被兜住）。 -->
-      <div class="splash-mustread" id="splash-mustread">
-        <div class="splash-alert" data-anti-scam="1">
-          <div class="splash-alert-t">免费 · 署名 · 防倒卖</div>
-          <p><strong>本站完全免费，没有收过任何人一分钱，个人出资和花费时间搭建的。开放二传二改但禁止以盈利为目的。</strong></p>
-          <p><strong>Mochi字卡网站完全免费。作者只有两个账号：小红书@言序（1842523578）和抖音@言序（58334080131）。</strong>作者不玩抖音、不回消息，是看到有人想花钱求网站才开的号，仅用于发布本站链接。本站不收取任何费用，如有出现任何收费情况，均为诈骗，注意防止被骗。</p>
-          <p><strong>二传、分享本站链接必须标注作者署名：小红书 @言序（1842523578），禁止删除或修改。</strong>严禁冒为自己制作、删除篡改署名，或以任何形式收费倒卖本站链接、安装包——本站完全免费，收费即诈骗。如果你是花钱买来的链接：你被骗了，请拒付退款并举报卖家。</p>
-        </div>
-        <!-- v3.26.x #864（用户 2026-09-19 直派「开屏显眼的地方，顶部需要说明：公告内容已缩减，原公告内容的
-             很多使用说明已移动至【设置】的【关于】里」）——夹在品牌卡署名行与停更公告之间＝开屏第一屏第一眼
-             可见（同 #793 的放置口径）；静态 DOM（data-about-tip 标记，不占 data-anti-scam / data-browser-warn /
-             data-stop-update 命名空间，与 clock.js / pwa.js 看门狗的认领与重建互不干扰）。指向的内容
-             （#792 写进「设置 → 关于」的「数据与存储（重要）」「常见问题」「使用说明」）已在位，本批只补开屏侧
-             的入口说明，不改公告正文与公告卡（在线 notice.json 覆盖只改公告列表，覆盖不到此处） -->
-        <div class="splash-abouttip" data-about-tip="1">
-          <p><strong>公告已精简：原公告里的大量使用说明已移到【设置 → 关于】</strong>（数据与存储 / 常见问题 / 使用说明）。有问题先去那里找答案即可。</p>
-        </div>
-        <!-- v3.26.x #793：停更公告横幅——2026年9月底后永久停更＋停更后设备兼容 bug 不再代调（用户 2026-09-18 直派
-             「开屏第一页显眼的地方新增」）。放品牌卡署名行下方＝开屏第一屏必见（#864 的公告指引条插在其上，
-             两条同在第一屏）；红色警示形态（同 #315b 免责卡红）；
-             静态 DOM（data-stop-update 标记，不占 data-anti-scam / data-browser-warn 命名空间，与 clock.js / pwa.js
-             看门狗的认领与重建互不干扰）。#792 批已把「2026.9.30 完结永久停更」写进设置→关于，此处为开屏侧同步口径 -->
-        <div class="splash-stopupdate" data-stop-update="1">
-          <div class="splash-stopupdate-t">停更公告 · 2026年9月底后永久停更</div>
-          <p><strong>mochi字卡 2026年9月底后永久停更。</strong>停更后不会再帮人调不同人的设备型号的兼容 bug。</p>
-          <p>作者自己的手机使用无异常情况；其他人的设备上的问题，不报出来作者手机碰不到、也无法发现——不同手机型号的情况就是不同。</p>
-          <p><strong>永久停更以后，建议自己拿代码给 AI 调</strong>（代码已在 GitHub 完全开源，可自行下载修改）。</p>
-        </div>
-        <!-- v3.26.x #738（用户 2026-09-18 小米17 Pro 自带浏览器直派「安卓不建议使用手机自带的浏览器，
-             可能会有很多兼容问题，这个开屏要在显眼的地方，要标红」）——红色警示卡置顶第二位（防倒卖卡之后）；
-             静态 DOM（data-browser-warn 标记，不占 data-anti-scam 命名空间、与 clock.js 看门狗认领不冲突），
-             在线 notice.json 覆盖只改公告列表，不影响此处；同章文案另见 notice.json「浏览器兼容提醒」节 -->
-        <div class="splash-alert splash-browser" data-browser-warn="1">
-          <div class="splash-alert-t">安卓用户 · 请勿使用手机自带浏览器</div>
-          <p><strong>安卓手机不建议使用自带浏览器打开本站（小米 / 华为 / OPPO / vivo / 荣耀 / 夸克等），自带浏览器兼容问题多。</strong>已实测出现：点导入 / 添加按钮没反应（系统相册弹不出来）、显示错位、卡顿等。</p>
-          <p>建议改用 <strong>Chrome 或 Edge 浏览器</strong>打开本站；或在浏览器菜单里「添加到主屏幕 / 安装应用」，之后从桌面图标进入。</p>
-        </div>
-        <!-- v8.29 #991（用户 2026-09-21 直派「关于安卓不要使用手机自带的默认浏览器……和 ios 要添加快捷方式到主屏幕打开，
-             iOS 因为设备会一直清除数据，添加到主屏幕还可以改善一点。这个也要写在开屏显眼的地方，一直有用户搞不清楚」）——
-             位置：紧跟上一条「安卓浏览器」卡、同组相邻＝开屏第一屏必见（必读卡组整组在品牌卡之前，见 #976）；
-             形态：琥珀＝#976 定的「需要你操作」族（同「系统内置字卡锁」），不占橙（须知/提醒）与红（使用红线）名额；
-             静态 DOM（data-ios-home 标记，不占 data-anti-scam / data-browser-warn / data-stop-update / data-about-tip
-             命名空间，与 clock.js 置顶卡回填、pwa.js 5s 看门狗互不干扰）；在线 notice.json 覆盖只改公告列表/章节，
-             覆盖不到此处，故 notice.json 的摘要与「浏览器兼容提醒」章同步补同口径一条（两份同步：静态兜底 + 在线权威源）。
-             口径与已入库的 设置 → 关于「减少数据被手机清掉的几率」/「iPhone / iPad（Safari）用户必看」、使用说明 iOS 章、
-             导出数据胶囊、备份提醒顶条（#980）一致，不新增任何行为——iOS 的 7 天规则（ITP 对可脚本写入存储的上限）
-             与「主屏幕应用不计入、且与 Safari 是两套独立存储」是 Apple 的既有策略，属设备限制，只能靠
-             「添加到主屏幕 + 定期导出备份」降低概率（不是「装了就绝对不丢」）。 -->
-        <div class="splash-alert splash-ioshome" data-ios-home="1">
-          <div class="splash-alert-t">iPhone / iPad 用户 · 请把本站「添加到主屏幕」再用</div>
-          <p><strong>iPhone 上数据总是丢，多半就是没装到主屏幕：</strong>Safari 会在<b>连续 7 天没打开本站</b>后自动清空它的全部本地数据（Apple 的隐私策略，网站躲不过）；手机存储紧张时，系统也会回收网页数据。</p>
-          <p><strong>把本站「添加到主屏幕」、之后从桌面图标打开，能明显改善这一点</strong>（主屏幕应用不计入那 7 天）。做法：用 <b>Safari</b> 打开本站 → 点底部中间的「分享」按钮（方框加箭头）→「添加到主屏幕」→ 再从手机桌面点新图标进入。</p>
-          <p><b>注意：主屏幕应用与 Safari 是两套独立存储</b>，切换前先在 设置 → 通用 →「导出数据」导一份完整备份，切过去后再「导入数据」恢复；平时都从桌面图标打开用。（安卓没有这条 7 天规则，但存储紧张时系统同样会清网页数据，所以两种手机都要定期导出备份。）</p>
-        </div>
-        <!-- v3.26.x：使用前提卡——先认清「字卡传讯」再用（纯代码运行/没有 AI/不是小手机）；
-             #611 后合并原「不是小手机 · 禁止扩圈」卡（去重，两卡同一主题）；静态 DOM（tag 'w' 非数字，
-             与 clock.js 的 1/2/3('s') 认领不冲突），在线 notice.json 覆盖只改公告列表，不影响此处 -->
-        <div class="splash-alert splash-what" data-anti-scam="w">
-          <div class="splash-alert-t">使用前提 · 先认清本站是什么</div>
-          <p><strong>本站是字卡传讯，纯代码运行，没有任何 AI，不是小手机。</strong>请至少了解什么是字卡传讯、使用过其他传讯网站，再进行使用。</p>
-          <p><strong>本站不是小手机，请勿带 #小手机 等相关 tag 发帖引流。</strong>作者做这个站只是为了方便字卡传讯交流，不是为了扩圈；现在使用的人越来越多，请大家保持基本的礼貌与规则，不要扩圈、刷屏引流，谢谢。</p>
-        </div>
-        <!-- v3.27.x #315：免责声明置顶卡——未成年人禁止使用 + 字卡为随机代码自担责任；静态 DOM（tag 'd' 非数字，与 clock.js 的 1/2/3('s') 认领不冲突），在线 notice.json 覆盖只改公告列表，不影响此处；#315b 红色警示形态置顶首位；#315c 细化为四条：18 周岁红线+点击即同意 / 虚构娱乐与真实关系边界+心理援助热线 / 后果自担与作者免责 / 纯本地数据与备份责任 -->
-        <div class="splash-alert splash-disclaimer" data-anti-scam="d">
-          <div class="splash-alert-t">免责声明</div>
-          <p><strong>本站禁止未满 18 周岁的未成年人使用。点击进入即视为你确认已年满 18 周岁，并已阅读、理解并同意本页全部说明。</strong></p>
-          <p>1. 本站所有字卡回复、TA 的消息与互动均为<strong>预先编写的随机代码随机触发，纯属虚构娱乐</strong>，不代表任何真实人物的观点、承诺或情感，不具备任何真实、法律、医疗、心理或情感效力。</p>
-          <p>2. <strong>本站的虚拟互动不能替代、也不应替代真实的人际交往、恋爱关系、心理疏导或专业帮助。</strong>如果你正处于情绪低落、焦虑或其他心理困境，请及时向家人朋友求助，或前往正规医疗机构、心理援助热线（全国心理援助热线：12356）寻求专业支持。</p>
-          <p>3. 使用本站产生的一切后果（包括但不限于情绪影响、时间消耗、数据丢失、设备问题）由使用者本人自行承担；未成年人违规使用的，相关责任由其本人及监护人承担。<strong>作者不承担任何直接或间接责任。</strong></p>
-          <p>4. 本站无后端服务器，所有数据仅保存在你自己的设备浏览器中，清除浏览器数据、卸载、换机、iOS 系统回收存储均会导致数据丢失，<strong>请务必定期导出备份</strong>；作者无法找回任何丢失数据。</p>
-        </div>
-        <!-- v3.27.x #319：防未成年人·系统内置字卡锁——默认锁定全部系统预设字卡，输对二级验证密码才放行；
-             纯静态卡骨架，状态文案/按钮/交互由 clock.js 接线渲染（card-lock.js 提供闸门），在线 notice.json 不影响此处。
-             #998（2026-09-21 用户直派「关于2级密码和暗号需要提醒。时间就在开屏第一页的某个目录，不要看第二页」）：
-             解锁提示改成明确指路——答案在第一页公告的章节里（第一页顶部「目录」可逐章翻），并写明不是第二页「进入前 · 作者必读公告」上的两个日期；
-             口径与 clock.js 的锁定态 tip / 解锁弹窗 / 进入后提醒弹窗一致（#1216 起开屏必读摘要块已撤除，指路走第一页目录）-->
-      </div>
+      
       <!-- v3.8.y：顶部品牌区统一装进一个卡片框（logo/标题/署名/原作信息成一个整体，更端庄精致） -->
       <div class="splash-brandcard">
         <div class="splash-logo">
@@ -9620,9 +9537,9 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
     <div class="splash-footcard">
       <!-- v3.8.y：底部版本块——两行：名称+版本 / 部署时间+实时秒数（实时秒写入 #splash-ver-live） -->
       <!-- #570：第三行开屏新版检测（ver-check.js 渲染）：检测中 / ✓已是最新 / ⇩有新版本可点更新 -->
-      <div class="splash-ver" id="splash-ver" data-build-ts="1796541685180">
+      <div class="splash-ver" id="splash-ver" data-build-ts="1796542757478">
         <span class="sv-app">Mochi 字卡传讯 <b>v8.54</b></span>
-        <span class="sv-deploy">部署于 2026-12-06 15:21<span id="splash-ver-live"></span></span>
+        <span class="sv-deploy">部署于 2026-12-06 15:39<span id="splash-ver-live"></span></span>
         <span class="sv-check" id="splash-ver-check" hidden></span>
       </div>
       <!-- v3.5.120：数据（IndexedDB 回填）加载完成前不显示「点击进入」按钮，
@@ -20347,4 +20264,4 @@ window.__mochiBootRetry = function () { try { location.reload(); } catch (e) {} 
 <!-- __MOCHI_EOF__ -->
 </body>
 </html>
-<!-- __MOCHI_EOF__ mxbij83g -->
+<!-- __MOCHI_EOF__ mxbj67hi -->
