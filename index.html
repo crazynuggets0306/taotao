@@ -9352,16 +9352,6 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
         <div class="splash-source">
           <div class="splash-source-line splash-clarify"><strong>「Mochi」这个名字与 milk 字卡没有关系，就是想取个简单的名字取的。</strong>本文因为有人公开二传本站链接，将其理解为新的 milk 二改字卡，故特此解释：本站不是 milk 字卡代码的二改版本，是从零开始独立编写的字卡传讯二创作品。</div>
         </div>
-        <!-- v3.8.y：原作/部署信息——本人原作本人部署，使用网站 + GitHub 库（每条单行完整显示） -->
-        <div class="splash-source">
-          <div class="splash-source-line">本人原作，本人部署。</div>
-          <div class="splash-source-line">使用网站为：<span class="splash-source-url">https://ling233330-star.github.io/mochi/</span></div>
-          <div class="splash-source-line">github库为：<span class="splash-source-url">https://github.com/ling233330-star/mochi</span></div>
-        </div>
-        <!-- v3.26.x #648：原版口径澄清——只有上述使用网站是本人原作、本人部署的原版；其余非作者本人发布的版本＝开放二传二改权限后产生的二传/二改版 -->
-        <div class="splash-source">
-          <div class="splash-source-line splash-clarify">除上述使用网站（本人原作、本人部署）外，其他非作者本人发布的版本，均是因本作开放二传二改权限而产生的二传/二改版，并非本站原版，特此说明。</div>
-        </div>
       </div>
       <!-- v3.5.112：开屏公告（发布说明） -->
       <!-- v3.6.x：公告内容可由 notice.json 远程覆盖（clock.js 拉取），此处写死内容为离线兜底 -->
@@ -9537,9 +9527,9 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
     <div class="splash-footcard">
       <!-- v3.8.y：底部版本块——两行：名称+版本 / 部署时间+实时秒数（实时秒写入 #splash-ver-live） -->
       <!-- #570：第三行开屏新版检测（ver-check.js 渲染）：检测中 / ✓已是最新 / ⇩有新版本可点更新 -->
-      <div class="splash-ver" id="splash-ver" data-build-ts="1796542757478">
+      <div class="splash-ver" id="splash-ver" data-build-ts="1796543684818">
         <span class="sv-app">Mochi 字卡传讯 <b>v8.54</b></span>
-        <span class="sv-deploy">部署于 2026-12-06 15:39<span id="splash-ver-live"></span></span>
+        <span class="sv-deploy">部署于 2026-12-06 15:54<span id="splash-ver-live"></span></span>
         <span class="sv-check" id="splash-ver-check" hidden></span>
       </div>
       <!-- v3.5.120：数据（IndexedDB 回填）加载完成前不显示「点击进入」按钮，
@@ -9555,7 +9545,7 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
            把免责从「默认你看了」升级为「明确勾选确认」，未勾选时进入按钮置灰 -->
       <label class="splash-age" id="splash-age-row" hidden>
         <input type="checkbox" id="splash-age-check">
-        <span>我已阅读并同意上方全部说明，确认本人已年满 18 周岁</span>
+        <span>我已阅读并知晓本站说明，确认本人已年满 18 周岁</span>
       </label>
       <div class="splash-btns">
         <!-- v3.26.x：按钮文案「点击进入」→「我已阅读并知晓」——把进入动作显性化为已读确认（公告没人看的低成本对策第一步；门控/样式/脚本定位均未动） -->
@@ -10614,7 +10604,6 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
         <div class="them-tab" data-tab="system">系统</div>
         <div class="them-tab" data-tab="tools">工具</div>
         <div class="them-tab" data-tab="diag">信息诊断</div>
-        <div class="them-tab" data-tab="about">关于</div>
       </div>
       <!-- 通用：全屏模式（置顶独立组） + 数据备份（导出/导入） + 联系人 / 桌面 + 入口行为 + 深色模式 / 手机桌面美化 -->
       <div class="them-sec" data-sec="basic">
@@ -10960,155 +10949,7 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
       <!-- 关于：按「应用信息 / 帮助与支持 / 隐私与法律 / 联系与反馈」四类整理（#606，2026-09-16）。
            只放「了解应用本身」的只读信息；会改数据/开关的仍留工具 tag。
            版本号 / 署名 / 防骗声明在分区外常驻底部，不随标签切换 -->
-      <div class="them-sec" data-sec="about">
-      <!-- #722（2026-09-18 用户直派）：项目周期与「内容仅供参考」常驻说明条——本项目功能太多、工程量太大，
-           2026.8.12 开工 ~ 2026.9.30 完结永久停更，没能把所有内容全部检查完写的有没有错误，需向用户明示仅供参考。
-           用 set-alert 现成样式放分区顶部（不新增 set-group，verify-about-cat B1/B2/B5 口径不变；非 set-row，设置搜索不受影响） -->
-      <div class="set-alert" id="about-eol-note"><b>本项目 2026.8.12 开工，2026.9.30 完结，之后永久停更、不再更新。</b>功能太多、工程量太大，没能把所有内容全部检查完、写的有没有错误没法逐一保证——所以本站所有内容仅供参考。停更后遇到问题可先看「使用说明」和「常见问题」；重要数据请定期导出备份。</div>
-      <!-- #792（2026-09-18 用户直派）：数据与存储必读——小白用户对「数据为什么会没」有大量重复疑问
-           （浏览器自动清数据 / 存储权限 / 无痕模式 / 备份 / 是不是 bug），逐条写成只读说明放关于段最顶。
-           三处同步：详版弹窗文案在 personalize.js initAboutInfo，短版功能说明在 settings-help.js，警示条+行在此 -->
-      <div class="set-alert" id="about-storage-note"><b>数据无价，先懂三条设备限制：</b>① 本站数据只存在你这台手机的这个浏览器里，没有云端、不会自动同步；② 浏览器 / 手机系统在「清理垃圾、释放空间、存储不足、长时间不打开」时会自动清掉网站数据；③ 无痕（隐私）模式一关就全部清空。这些都不是 bug、删了也找不回——唯一防线是定期导出备份（设置 → 通用 → 导出数据）。逐条详解见下方「数据与存储（重要）」。</div>
-      <!-- #884（2026-09-20 用户直派「低电量模式会卡也要在关于里写清楚」）：关于段第三条必读警示条，
-           与 工具段「手机卡顿说明」、使用说明第 11 节、settings-help 功能说明、诊断【性能】帧率行五处同口径。
-           非 set-row＝设置搜索不受影响（同 #722/#792 口径）；verify-about-cat B1/B2/B5 只数分组与入口行，不拦 -->
-      <div class="set-alert" id="about-storage-reduce"><b>减少数据被手机清掉的几率（照做能大幅降低丢数据概率）：</b>① <b>把本站「添加到主屏幕」用</b>——iPhone：Safari 底部中间的分享按钮（方框加箭头）→「添加到主屏幕」，之后从桌面图标打开；浏览器里直接打开的网页，是手机清数据时最先被清的，桌面图标的存储耐用得多。② <b>给手机留几个 GB 空闲存储</b>（设置 → 通用 → iPhone 储存空间）：手机越满，系统越会回收网页数据。③ <b>别点 Safari 的「清除历史记录与网站数据」</b>——那会连本站数据一起清掉。④ <b>导出的备份文件存多处</b>（发微信给自己 / 云盘 / 文件 App 各留一份），别只留一个地方。</div>
-      <!-- #959（2026-09-21 用户直派「这个要写在关于里提醒 iOS 用户」）：iPhone/iPad Safari 7 天清空规则单列一条。
-           仅 iOS 显示——pwa.js 载入时对非 iOS 置 hidden（JS 未跑＝保留，宁可多提醒一句，不误藏）。
-           非 set-row＝设置搜索不受影响（同 #722/#792 口径）。 -->
-      <div class="set-alert" id="about-ios-pwa-note"><b>iPhone / iPad（Safari）用户必看：不装到桌面，数据会被「7 天规则」清空。</b>没把本站「添加到主屏幕」时，Apple 会在<b>连续 7 天没打开本站</b>后自动清空它的全部本地数据——这是 Safari 的隐私策略（ITP），任何网站都躲不过，网站也没法用代码阻止；<b>添加到主屏幕后从桌面图标打开就不受这条限制</b>（主屏应用不计入这 7 天）。<b>注意：主屏幕应用和 Safari 是两套独立存储</b>，所以请按顺序做：① 先导出一份完整备份（设置 → 通用 → 导出数据），存到「文件」App 或微信收藏；② 点 Safari 底部的分享按钮（方框加箭头）→「添加到主屏幕」→ 添加；③ 回手机桌面，点新出现的 Mochi 图标打开；④ 在打开的桌面应用里 设置 → 通用 → 导入数据，选第①步的备份文件恢复。之后平时都从桌面图标用，Safari 清不清都不影响你的数据。（安卓没有这条 7 天规则，但存储紧张时系统也会清网页数据，仍要定期导出备份。）</div>
-      <!-- #1370（2026-09-28 用户直派「需要在使用说明和功能里说明 手机需要关省电模式之类的防止卡顿」）：这条警示条现在讲两件事——
-           ①省电模式把整机调半速（#884 原口径）；②「另一种卡」＝系统省电/后台管控把网页收回（表现＝切回来白一下、页面自己重载）。
-           同一套「回收」口径写在：使用说明第 10 节（前提 5＋挂久失效那两条）、第 11 节（新增三条）、第 12 节保活条、
-           本条警示条、设置页 #bg-keep-sub、settings-help「后台保活」「后台通知」两条、device.js 诊断【保活现场】回收计数行（#1199）。
-           改任一处须一起改；尤其不许把「关 Edge 睡眠标签页 / Chrome 内存节省程序」写成对**已加到桌面的本站**有效的办法——
-           那两个只管浏览器标签页（#1199 已据此改掉诊断文案，本批把其余镜面跟上并删掉「最有效的一步」那句旧结论）。 -->
-      <div class="set-alert" id="about-perf-note"><b>手机发卡？先查「省电模式」：</b>iPhone 的「低电量模式」、安卓各家的「省电模式 / 低电量模式 / 超级省电」都会把手机调成半速——帧率锁半、处理器降速，表现为滑动、切页、打字全都变卡。<b>这是系统行为，不是网站坏了，关掉立刻恢复</b>（iPhone：设置 → 电池 → 关掉「低电量模式」；安卓：设置 → 电池，各厂商叫法不同）。安卓用户若只卡这一个应用，再检查「电池优化 / 后台运行限制」有没有把浏览器限死。确认没开省电还卡，再到 设置 → 信息诊断 →「手机卡顿说明」按清单对症处理。<b>另一种「卡」不是数据多，是手机把网页收回了</b>（切回来先白一下、页面自己重载、后台消息与弹窗有一截没收到）：① 系统设置 → 应用 → 本浏览器 → 省电 / 电池策略选「<b>无限制 / 允许后台活动</b>」；② 最近任务里把本站<b>锁定</b>、别横向划掉；③ <b>Edge「睡眠标签页」/ Chrome「内存节省程序」只管浏览器标签页，已加到桌面的本站改那两处没有用</b>。步骤与原理见 使用说明第 11 节。</div>
-      <div class="set-group glass">
-        <div class="gs-title">数据与存储（重要）</div>
-        <div class="set-row" id="row-faq-st-lose">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
-          <div class="txt">数据为什么会自己没<span class="sub">浏览器/系统自动清除 · 设备限制 · 先看这条</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-st-perm">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 5-5.5"/></svg></div>
-          <div class="txt">浏览器的存储权限与设置<span class="sub">允许保存网站数据 · 关掉「自动清除」类开关</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-st-incog">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0112 20c-7 0-11-8-11-8a18.45 18.45 0 015.06-5.94M9.9 4.24A9.12 9.12 0 0112 4c7 0 11 8 11 8a18.5 18.5 0 01-2.16 3.19m-6.72-1.07a3 3 0 11-4.24-4.24"/><path d="M1 1l22 22"/></svg></div>
-          <div class="txt">为什么不能用无痕模式<span class="sub">关掉就全部清空 · 无法找回</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-st-backup">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg></div>
-          <div class="txt">怎么备份与恢复（唯一防线）<span class="sub">导出完整备份 · 存到浏览器清不到的地方</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-st-bug">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div>
-          <div class="txt">丢数据了，怎么判断是不是 bug<span class="sub">先按清单自查</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-      </div>
-      <!-- 应用信息：功能介绍与许可 / 版本与更新 / 开源与致谢 -->
-      <div class="set-group glass">
-        <div class="gs-title">应用信息</div>
-        <div class="set-row" id="row-about">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 14.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg></div>
-          <div class="txt">功能介绍与可二传二改许可</div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <!-- #606 版本与更新：显示当前版本，点开说明更新机制并提供「检查更新」（导航见 personalize.js） -->
-        <div class="set-row" id="row-changelog">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M2.5 22v-6h6M2 12c0-5.5 3.5-10 10-10 3.7 0 7 2 8.8 5M22 12c0 5.5-3.5 10-10 10-3.7 0-7-2-8.8-5"/></svg></div>
-          <div class="txt">版本与更新<span class="sub">当前版本 · 一键更新到最新（更新摘要见开屏公告）</span></div>
-          <div class="val" id="about-ver-val">v8.54</div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <!-- #606 开源与致谢：开源/私有部署说明 + 灵感来源与致谢（内容与功能介绍页同源，做成独立入口） -->
-        <div class="set-row" id="row-opensource">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div>
-          <div class="txt">开源与致谢<span class="sub">代码开源 · 灵感来源与感谢名单</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-      </div>
-      <!-- 帮助与支持：使用说明（从工具 tag 移入） -->
-      <div class="set-group glass">
-        <div class="gs-title">帮助与支持</div>
-        <div class="set-row" id="row-guide">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11.2 12h1.2v4.6"/></svg></div>
-          <div class="txt">使用说明<span class="sub">快速开始 · 安装方式 · iPhone / iOS 限制 · 后台弹窗 · 手机卡顿 · 设备与浏览器限制 · 只是网页（前端网站） · 数据备份 · 常见问题</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="gs-sub" id="guide-sub">第一次用建议先看「快速开始」和「数据备份」。iPhone 推荐用 <b>Safari</b> 打开本站 → 底部「分享」→「添加到主屏幕」，再从桌面图标打开使用（无浏览器栏、全屏更完整、也不跟一堆标签页抢内存）；用 Edge / Chrome 添加只会建快捷方式。</div>
-      </div>
-      <!-- 常见问题：从开屏「其他说明与常见问题 / 四、关于全屏模式失效 / 八、关于系统预设字卡和功能设置」
-           搬来的只读说明（#611，2026-09-16；开屏删除、移入设置→关于） -->
-      <div class="set-group glass">
-        <div class="gs-title">常见问题</div>
-        <div class="set-row" id="row-faq-app">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
-          <div class="txt">会不会做成 App<span class="sub">暂不考虑 · 原因说明</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-app2">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
-          <div class="txt">自己转 App 使用<span class="sub">套壳不可取 · 桌面快捷方式可用</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-addcard">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 9v6M9 12h6"/></svg></div>
-          <div class="txt">怎么添加字卡<span class="sub">系统预设字卡 + 自定义字卡</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-fullscreen">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 00-2 2v3M16 3h3a2 2 0 012 2v3M8 21H5a2 2 0 01-2-2v-3M16 21h3a2 2 0 002-2v-3"/></svg></div>
-          <div class="txt">全屏模式失效<span class="sub">切后台会失效 · 怎么恢复</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-preset">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg></div>
-          <div class="txt">系统预设字卡与功能设置<span class="sub">建议打开使用 · 原因说明</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <!-- #961（2026-09-21 用户直派）：新增三条高频误解 FAQ——没有账号/不会自动同步、浏览器与桌面图标两套存储、收不到消息与通知 -->
-        <div class="set-row" id="row-faq-noacct">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-6 8-6s8 2 8 6"/></svg></div>
-          <div class="txt">没有账号、不会自动同步<span class="sub">数据不会跟着换机 · 只能靠导出/导入搬</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-twostore">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
-          <div class="txt">浏览器和桌面图标是两份数据<span class="sub">装到桌面后是空的 · 不是数据丢了</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-        <div class="set-row" id="row-faq-notify">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg></div>
-          <div class="txt">收不到消息、通知不弹<span class="sub">网页不是 App · 受浏览器/系统限制</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-      </div>
-      <!-- 隐私与法律：隐私与数据安全声明（只读说明，导航见 personalize.js） -->
-      <div class="set-group glass">
-        <div class="gs-title">隐私与法律</div>
-        <div class="set-row" id="row-privacy">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <div class="txt">隐私与数据安全<span class="sub">纯本地存储 · 不联网不上传 · 数据怎么保</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-      </div>
-      <!-- 联系与反馈：作者账号与反馈渠道（只读说明，导航见 personalize.js） -->
-      <div class="set-group glass">
-        <div class="gs-title">联系与反馈</div>
-        <div class="set-row" id="row-contact">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M22 6l-10 7L2 6"/></svg></div>
-          <div class="txt">联系作者 / 反馈<span class="sub">作者账号</span></div>
-          <div class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-        </div>
-      </div>
-      </div><!-- /them-sec about -->
+      <!-- /them-sec about -->
       <div class="ver">Mochi 字卡传讯 v8.54</div>
       <div class="ver-credit">原版小红书@言序（1842523578）</div>
       <!-- v3.27.x：设置页底部防骗声明 -->
@@ -11507,7 +11348,7 @@ font-family:inherit; padding:4px 2px; cursor:pointer; -webkit-tap-highlight-colo
             </div>
             <div class="lic-p">原创极简风情侣字卡传讯，不是小手机：黑白灰简约设计，数据全部保存在本地、无需联网；所有内容均为代码触发、按概率运行，联系方可主动发送聊天消息。代码从零编写并完全开源——本作即原版。</div>
             <!-- v3.26.x #648：原版口径澄清——唯一原版使用网站＋其他版本均为开放二传二改产生的二传/二改版 -->
-            <div class="lic-p" style="margin-top:6px">唯一原版使用网站（本人原作、本人部署）：<b>https://ling233330-star.github.io/mochi/</b>；除此之外，其他非作者本人发布的版本，均是因本作开放二传二改权限而产生的二传/二改版，特此说明。</div>
+            <div class="lic-p" style="margin-top:6px">除此之外，其他非作者本人发布的版本，均是因本作开放二传二改权限而产生的二传/二改版，特此说明。</div>
             <div class="lic-pills">
               <span class="lic-pill">纯本地存储</span>
               <span class="lic-pill">无需联网</span>
@@ -20264,4 +20105,4 @@ window.__mochiBootRetry = function () { try { location.reload(); } catch (e) {} 
 <!-- __MOCHI_EOF__ -->
 </body>
 </html>
-<!-- __MOCHI_EOF__ mxbj67hi -->
+<!-- __MOCHI_EOF__ mxbjq30y -->
